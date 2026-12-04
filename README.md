@@ -29,9 +29,27 @@ models on both datasets. Include Challenger's probability of damage at 31°F.
 1. Are there any differences between your implementation of logistic
    regression and the sklearn model? How did the sklearn model perform on
    the datasets? Include the settings, accuracies, and confusion matrices.
+
+My Model:
+Accuracy: 0.887500
+CM:
+[[37  3]
+ [ 6 34]]
+
+Sklearn: penalty == l2, C = 0.01, max_iterations = 100
+Accuracy: 0.912500
+CM:
+[[38  2]
+ [ 5 35]]
+
+There was a difference of two cases from my model to the sklearn model. My model had one less TN and one more TP. Whether this trend would continue (mine being a better predictor of TN, etc) is uncertain and I'd likely have to test it on more data. 
+
 2. So far, we have run logistic regression and Naive Bayes on different
    types of datasets. Why is that? Discuss the types of features and labels
    that we worked with in each case.
+
+Naive Bayes 
+
 3. Regarding the Challenger data specifically, what was your final predicted
    probability of O-ring damage after fitting the model? Is this what you
    expected? Based on the available evidence, would you have recommended
@@ -39,11 +57,16 @@ models on both datasets. Include Challenger's probability of damage at 31°F.
    helped increase confidence in the prediction? Distinguish damage from a
    catastrophic accident and discuss extrapolation.
 
+My predicted probability of O-ring damage is about p(1) = 0.8 which would label it 
+accurately as a 1. This makes sense since we can see from the model that as temperatures decrease
+the p of damage increases. Based on this data, I would have not reccomended it launch. More data on intermediary points between 50 and 30 degrees would have helped increase my confidence. 
+
+
 ## Feedback (ungraded)
 
-Hours spent:
-Difficulty (1–5):
-Biggest challenge:
+Hours spent: 10
+Difficulty (1–5): 3
+Biggest challenge: The written problem set was challenging
 
 ## Submission
 
